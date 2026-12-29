@@ -64,6 +64,19 @@ section .innen>*+*{margin-top:var(--s2)}
 .marken{display:flex;flex-wrap:wrap;gap:var(--s1)}
 .marken li{padding:6px 14px;border-radius:99px;background:var(--grund);border:1px solid var(--schmuck);font-weight:600}
 
+.recht{max-width:720px;padding-block:var(--s4)}
+.recht>*+*,.wichtig>*+*{margin-top:var(--s2)}
+.recht h1{font-size:clamp(2rem,9vw,3.25rem);hyphens:auto}
+.recht h2{font-variant-numeric:lining-nums;margin-top:var(--s3);font-size:1.625rem}
+.recht ul{padding-left:1.25em;list-style:disc}
+address{font-style:normal}
+mark{background:var(--flaeche);color:var(--haupt);font-weight:600}
+.entwurf,.wichtig{padding:var(--s2);border:2px solid var(--haupt);border-radius:var(--radius)}
+.wichtig h2{margin-top:0}
+
 footer{padding-block:var(--s3);background:var(--haupt);color:var(--grund)}
+.fusslinks{display:flex;flex-wrap:wrap;gap:0 var(--s3)}
+.fusslinks a{display:block;line-height:44px;color:inherit}
+footer :focus-visible{outline-color:currentColor}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
