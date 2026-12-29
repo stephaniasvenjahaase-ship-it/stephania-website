@@ -56,7 +56,6 @@ section .innen>*+*{margin-top:var(--s2)}
 .knopf:hover{text-decoration:underline}
 
 .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:var(--s2)}
-#ueber-mich .karten{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
 .karte{padding:var(--s3);border-radius:var(--radius);background:var(--grund);border:1px solid var(--schmuck)}
 .karte>*+*{margin-top:var(--s1)}
 .symbol{font-size:1.75rem;line-height:1}
