@@ -1,0 +1,74 @@
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  /* Farben */
+  --haupt:#6b1424;
+  --schmuck:#c98a8a; /* nur Zierde, zu wenig Kontrast für Text */
+  --flaeche:#f6f3f2;
+  --grund:#fff;
+  --text:#2b1b22;
+  --text-leise:#745560;
+  /* Schriften */
+  --schrift:Figtree,system-ui,sans-serif;
+  --schrift-titel:"Cormorant Garamond",Georgia,serif;
+  /* Abstände */
+  --s1:8px;
+  --s2:16px;
+  --s3:24px;
+  --s4:64px;
+  --radius:18px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--s2)}
+body{margin:0;background:var(--grund);color:var(--text);font:1.0625rem/1.6 var(--schrift);overflow-wrap:break-word}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+h1,h2{font-family:var(--schrift-titel);line-height:1.1;color:var(--haupt)}
+h1{font-size:clamp(2.5rem,9vw,4.25rem)}
+h2{font-size:clamp(2rem,6vw,2.75rem)}
+h3,h4{margin:0;font-size:1.1875rem;line-height:1.3}
+h3.zwischen{margin-top:var(--s3);font-size:1.375rem;color:var(--haupt)}
+a{color:var(--haupt)}
+.karte a:not(.knopf){display:inline-block;padding-block:10px}
+:focus-visible{outline:3px solid var(--haupt);outline-offset:3px}
+
+.innen{width:min(100% - 2*var(--s2),1040px);margin-inline:auto}
+.sprung{position:absolute;left:var(--s2);top:-100px;padding:var(--s1) var(--s2);background:var(--grund)}
+.sprung:focus{top:var(--s1)}
+
+.kopf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 var(--s3);padding-block:var(--s1)}
+.marke{font:700 1.75rem/44px var(--schrift-titel);text-decoration:none}
+.kopf ul{display:flex;flex-wrap:wrap;gap:0 var(--s3)}
+.kopf li a{display:block;line-height:44px;font-weight:600;text-decoration:none}
+.kopf li a:hover{text-decoration:underline}
+
+section{padding-block:var(--s4)}
+section:nth-of-type(odd){background:var(--flaeche)}
+section .innen>*+*{margin-top:var(--s2)}
+section .innen>h3.zwischen{margin-top:var(--s3)}
+.zeile{font-size:.875rem;font-weight:700;letter-spacing:.08em;color:var(--text-leise)}
+.zeile::after{content:"";display:block;width:48px;height:3px;margin-top:var(--s1);background:var(--schmuck)}
+.breit{max-width:65ch}
+
+.knoepfe{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.knopf{display:inline-block;padding:12px 24px;border:2px solid var(--haupt);border-radius:14px;background:var(--haupt);color:var(--grund);font-weight:700;text-decoration:none}
+.knopf.zwei{background:transparent;color:var(--haupt)}
+.knopf:hover{text-decoration:underline}
+
+.karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:var(--s2)}
+.karte{padding:var(--s3);border-radius:var(--radius);background:var(--grund);border:1px solid var(--schmuck)}
+.karte>*+*{margin-top:var(--s1)}
+.paar{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.symbol{font-size:1.75rem;line-height:1}
+.liste{padding-left:1.25em;list-style:disc}
+.preis strong{font:700 2rem/1 var(--schrift-titel);font-variant-numeric:lining-nums;color:var(--haupt)}
+blockquote{margin:0;padding-left:var(--s2);border-left:3px solid var(--schmuck);font:700 1.5rem/1.3 var(--schrift-titel);color:var(--haupt)}
+.klein{font-size:.9375rem;color:var(--text-leise);font-weight:600}
+.marken{display:flex;flex-wrap:wrap;gap:var(--s1)}
+.marken li{padding:6px 14px;border-radius:99px;background:var(--grund);border:1px solid var(--schmuck);font-weight:600}
+
+footer{padding-block:var(--s3);background:var(--haupt);color:var(--grund)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
