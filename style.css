@@ -88,7 +88,8 @@ section .innen>.stationen{margin-top:var(--s1)}
 details>*+*{margin-top:var(--s2)}
 summary{min-height:44px;padding:10px 0;font-weight:700;color:var(--haupt);cursor:pointer}
 .paar{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
-.symbol{font-size:1.75rem;line-height:1}
+svg[hidden]{display:none}
+.symbol{width:2rem;height:2rem;margin-left:-4px;fill:none;stroke:var(--haupt);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .liste{padding-left:1.25em;list-style:disc}
 .preis strong{font:700 2rem/1 var(--schrift-titel);font-variant-numeric:lining-nums;color:var(--haupt)}
 blockquote{margin:0;padding-left:var(--s2);border-left:3px solid var(--schmuck);font:700 1.5rem/1.3 var(--schrift-titel);color:var(--haupt)}
