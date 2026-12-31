@@ -1,5 +1,10 @@
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Ersatzschriften mit angeglichenen Maßen, damit beim Laden nichts springt */
+@font-face{font-family:"Figtree Ersatz";src:local("Arial"),local("Liberation Sans");font-weight:300 500;size-adjust:99.9%;ascent-override:95.1%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:"Figtree Ersatz";src:local("Arial Bold"),local("Liberation Sans Bold");font-weight:600;size-adjust:95%;ascent-override:100%;descent-override:26.3%;line-gap-override:0%}
+@font-face{font-family:"Figtree Ersatz";src:local("Arial Bold"),local("Liberation Sans Bold");font-weight:700 900;size-adjust:95.9%;ascent-override:99.1%;descent-override:26.1%;line-gap-override:0%}
+@font-face{font-family:"Cormorant Ersatz";src:local("Times New Roman Bold"),local("Liberation Serif Bold");font-weight:700;size-adjust:92.2%;ascent-override:100.3%;descent-override:31.1%;line-gap-override:0%}
 
 :root{
   /* Farben */
@@ -10,8 +15,8 @@
   --text:#2b1b22;
   --text-leise:#745560;
   /* Schriften */
-  --schrift:Figtree,system-ui,sans-serif;
-  --schrift-titel:"Cormorant Garamond",Georgia,serif;
+  --schrift:Figtree,"Figtree Ersatz",system-ui,sans-serif;
+  --schrift-titel:"Cormorant Garamond","Cormorant Ersatz",Georgia,serif;
   /* Abstände */
   --s1:8px;
   --s2:16px;
