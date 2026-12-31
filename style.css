@@ -39,7 +39,7 @@ a{color:var(--haupt)}
 .sprung:focus{top:var(--s1)}
 
 .kopf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 var(--s3);padding-block:var(--s1)}
-.marke{font:700 1.75rem/44px var(--schrift-titel);text-decoration:none}
+.marke{display:flex;align-items:center;gap:var(--s1);font:700 1.25rem/44px var(--schrift-titel);text-decoration:none}
 .kopf ul{display:flex;flex-wrap:wrap;gap:0 var(--s3)}
 .kopf li a{display:block;line-height:44px;font-weight:600;text-decoration:none}
 .kopf li a:hover{text-decoration:underline}
