@@ -43,6 +43,16 @@ a{color:var(--haupt)}
 .kopf ul{display:flex;flex-wrap:wrap;gap:0 var(--s3)}
 .kopf li a{display:block;line-height:44px;font-weight:600;text-decoration:none}
 .kopf li a:hover{text-decoration:underline}
+.menue{display:none;min-height:44px;padding:0 var(--s2);border:2px solid var(--haupt);border-radius:14px;background:var(--grund);color:var(--haupt);font:700 1.0625rem var(--schrift);cursor:pointer}
+/* Am Handy klappt das Menü auf (popover, ohne JavaScript). Ältere Browser zeigen die Liste wie bisher offen. */
+#menue{position:static;width:auto;margin:0;padding:0;border:0;background:none;color:inherit;overflow:visible}
+@media (max-width:55.99em){
+  @supports selector(:popover-open){
+    .menue{display:block}
+    #menue:not(:popover-open){display:none}
+    #menue:popover-open{display:block;position:absolute;inset:60px var(--s2) auto;padding:var(--s1) var(--s2);border:2px solid var(--haupt);border-radius:var(--radius);background:var(--grund)}
+  }
+}
 
 section{padding-block:var(--s4)}
 section:nth-of-type(odd){background:var(--flaeche)}
