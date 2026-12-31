@@ -14,6 +14,20 @@
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<!-- Symbole, eingebunden mit <use>. Farbe und Strich stehen in style.css bei .symbol -->
+<svg hidden>
+  <symbol id="s-tropfen" viewBox="0 0 24 24"><path d="M12 3c3.8 4.6 6 7.7 6 11a6 6 0 0 1-12 0c0-3.3 2.2-6.4 6-11z"/><path d="M9 14a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="s-gespraech" viewBox="0 0 24 24"><path d="M4 5h11v8H9l-3 3v-3H4z"/><path d="M18 9h2v8h-2v3l-3-3h-4"/></symbol>
+  <symbol id="s-schild" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.8-2.8 8-7 10-4.2-2-7-5.2-7-10V6z"/><path d="M9 12l2.2 2.2L15 10"/></symbol>
+  <symbol id="s-hantel" viewBox="0 0 24 24"><path d="M7 7v10M4 9.5v5M17 7v10M20 9.5v5M7 12h10"/></symbol>
+  <symbol id="s-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8l3.8 2.8-1.45 4.4h-4.7L8.2 10.8zM12 8V3M15.8 10.8l4.7-1.6M14.35 15.2l2.9 4M9.65 15.2l-2.9 4M8.2 10.8L3.5 9.2"/></symbol>
+  <symbol id="s-puls" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+  <symbol id="s-blatt" viewBox="0 0 24 24"><path d="M20 4C11 4 5 8 5 14c0 3 2 5 5 5 6 0 10-6 10-15z"/><path d="M4 21c2-5 5-8 10-11"/></symbol>
+  <symbol id="s-lauf" viewBox="0 0 24 24"><circle cx="15" cy="4.5" r="1.8"/><path d="M7 9.5l4-2 3 1.5-2.5 5 3.5 2.5V21M11.5 14L9 17.5H4.5M14 9l2 2.5h3"/></symbol>
+  <symbol id="s-flamme" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 1.5.7 2.5 1.5 3C10.5 9 10.5 6 12 3z"/></symbol>
+  <symbol id="s-waage" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M5 7h14M5 7l-2.5 6h5zM19 7l-2.5 6h5z"/></symbol>
+  <symbol id="s-ruhe" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 9v6M12 9.5c-2.5 0-3.5 2.5-5.5 5M12 9.5c2.5 0 3.5 2.5 5.5 5M4 19c3 0 5-4 8-4s5 4 8 4c-3 1.3-13 1.3-16 0z"/></symbol>
+</svg>
 <header>
   <div class="innen kopf">
     <a class="marke" href="index.html"><img src="bilder/logo.webp" alt="SH" width="44" height="44"> Sportgesundheit</a>
@@ -120,25 +134,25 @@
     <p class="breit">Einige Angebote sind sofort buchbar, weitere folgen in Kürze. Schreib mir einfach — ich begleite dich individuell und wir finden gemeinsam, was du brauchst.</p>
     <div class="karten paar">
       <div class="karte">
-        <p class="symbol" aria-hidden="true">💆</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-tropfen"/></svg>
         <h3>Massage</h3>
         <p>Wohltuende Massagen zur Entspannung und Regeneration — individuell angepasst an deine Bedürfnisse und körperlichen Anforderungen.</p>
         <p><a class="knopf" href="https://calendly.com/stephaniahaase/massage" aria-label="Termin buchen: Massage">Termin buchen</a></p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🤝</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-gespraech"/></svg>
         <h3>Einzelcoaching</h3>
         <p>Persönliche 1:1-Sessions, individuell auf dich abgestimmt. Wir schauen gemeinsam, wo du stehst — und wie du dahin kommst, wo du hinwillst.</p>
         <p><a class="knopf" href="https://calendly.com/stephaniahaase/einzelcoaching" aria-label="Termin buchen: Einzelcoaching">Termin buchen</a></p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🛡️</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-schild"/></svg>
         <h3>Präventionsprogramm</h3>
         <p>Strukturierte Programme für Körper und Geist: Bewegung, Ernährung und Entspannung als ganzheitliches Paket — nachhaltig und alltagstauglich.</p>
         <p><a class="knopf" href="https://calendly.com/stephaniahaase/praventionsprogramm" aria-label="Termin buchen: Präventionsprogramm">Termin buchen</a></p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">💪</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-hantel"/></svg>
         <h3>Reha-Programm</h3>
         <p>Gezielte Rehabilitationsbegleitung nach Verletzungen oder Operationen — strukturiert, individuell und mit echtem Verständnis für Sportler-Körper.</p>
         <p><a class="knopf" href="https://calendly.com/stephaniahaase/reha-programm" aria-label="Termin buchen: Reha-Programm">Termin buchen</a></p>
@@ -159,18 +173,18 @@
     <h3 class="zwischen">Was ist UGC?</h3>
     <p class="breit">UGC (User Generated Content) ist Content, den ich für deine Marke erstelle — für deine eigenen Kanäle, Ads oder Website. Kein klassischer Influencer-Deal, sondern hochwertiger, natürlicher Content, der konvertiert.</p>
     <ul class="marken">
-      <li><span aria-hidden="true">📱</span> Instagram Reels</li>
-      <li><span aria-hidden="true">🎬</span> TikTok Videos</li>
-      <li><span aria-hidden="true">📸</span> Fotos</li>
-      <li><span aria-hidden="true">🎙️</span> Voiceover</li>
+      <li>Instagram Reels</li>
+      <li>TikTok Videos</li>
+      <li>Fotos</li>
+      <li>Voiceover</li>
     </ul>
     <h3 class="zwischen">Meine Themen</h3>
     <p class="breit">Ich erstelle Content in Bereichen, die ich wirklich lebe — dadurch wirkt es glaubwürdig und natürlich.</p>
     <ul class="marken">
-      <li><span aria-hidden="true">⚽</span> Fußball &amp; Sport</li>
-      <li><span aria-hidden="true">🩺</span> Gesundheit &amp; Bewegung</li>
-      <li><span aria-hidden="true">🌿</span> Lifestyle &amp; Bewusstsein</li>
-      <li><span aria-hidden="true">🥗</span> Ernährung</li>
+      <li>Fußball &amp; Sport</li>
+      <li>Gesundheit &amp; Bewegung</li>
+      <li>Lifestyle &amp; Bewusstsein</li>
+      <li>Ernährung</li>
     </ul>
     <h3 class="zwischen">Pakete</h3>
     <div class="karten">
@@ -236,27 +250,27 @@
     <p class="breit">Kein Redaktionsplan, keine Hochglanzfassade. Ich zeige, wie mein Leben wirklich ist — mit Lernstress, Spieltagen und allem dazwischen. Genau das verbindet mich mit meiner Community.</p>
     <blockquote>„Lieber echt als perfekt — das gilt für meinen Content genauso wie für alles andere.“</blockquote>
     <ul class="marken">
-      <li><span aria-hidden="true">⚽</span> Fußball-Fan</li>
-      <li><span aria-hidden="true">🩺</span> Physio-Azubi</li>
-      <li><span aria-hidden="true">🌿</span> Heilpraktikerin i.A.</li>
-      <li><span aria-hidden="true">🎥</span> Content Creatorin</li>
-      <li><span aria-hidden="true">☕</span> Kaffee-Junkie</li>
+      <li>Fußball-Fan</li>
+      <li>Physio-Azubi</li>
+      <li>Heilpraktikerin i.A.</li>
+      <li>Content Creatorin</li>
+      <li>Kaffee-Junkie</li>
     </ul>
     <div class="karten">
       <div class="karte">
-        <p class="symbol" aria-hidden="true">⚽</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-ball"/></svg>
         <h3>Fußball &amp; Content</h3>
         <p>Spielanalysen, Meinungen, Bundesliga-Fieber und alles, was Fußball-Herzen höher schlagen lässt. Authentisch, direkt und mit echter Ahnung.</p>
         <p class="klein">TikTok · Instagram</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🩺</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-puls"/></svg>
         <h3>Physiotherapie</h3>
         <p>Ich befinde mich mitten in der Ausbildung zur Physiotherapeutin. Sport, Körper und Bewegung sind nicht nur Beruf — sie sind Leidenschaft.</p>
         <p class="klein">In Ausbildung</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🌿</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-blatt"/></svg>
         <h3>Heilpraktiker-Studium</h3>
         <p>Parallel absolviere ich ein Fernstudium zur Heilpraktikerin — mit den Schwerpunkten Sportmedizin, Lebensmittelunverträglichkeiten und Heilpflanzenkunde.</p>
         <p class="klein">Fernstudium</p>
@@ -268,25 +282,25 @@
     <p class="breit">Prävention und Rehabilitation sind mein Kern — ergänzt durch ganzheitliches Wissen rund um Bewegung, Ernährung und natürliche Gesundheitsförderung.</p>
     <div class="karten paar">
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🛡️</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-schild"/></svg>
         <h4>Prävention</h4>
         <p>Probleme verhindern, bevor sie entstehen. Ich zeige, wie Bewegung, Ernährung und Körperbewusstsein als Schutzschild wirken.</p>
         <p class="klein">Bewegungsschulung · Haltungsanalyse · Gesundheitsedukation</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">💪</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-hantel"/></svg>
         <h4>Rehabilitation</h4>
         <p>Nach Verletzungen oder Beschwerden zurück zur vollen Leistung — strukturiert, individuell und mit echtem Verständnis für Sportler-Körper.</p>
         <p class="klein">Sportreha · Belastungssteuerung · Funktionelles Training</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🌿</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-blatt"/></svg>
         <h4>Ganzheitliche Gesundheit</h4>
         <p>Tipps &amp; Empfehlungen aus meinem Studium — wie Lebensmittel, Pflanzen und die Natur den Alltag sinnvoll ergänzen können. Kein Ersatz für medizinischen Rat, aber eine inspirierende Ergänzung.</p>
         <p class="klein">Heilpflanzenkunde · Naturheilkunde · Unverträglichkeiten</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🏃</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-lauf"/></svg>
         <h4>Sport &amp; Gesundheit</h4>
         <p>Wissen rund um Bewegung, Verletzungsprophylaxe und Leistungsfähigkeit — aus der Praxis auf dem Fußballplatz und der Physio-Ausbildung.</p>
         <p class="klein">Verletzungsprophylaxe · Performance · Fußball-spezifisch</p>
@@ -295,17 +309,17 @@
     <h3 class="zwischen">Meine Werte</h3>
     <div class="karten">
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🔥</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-flamme"/></svg>
         <h4>Stärke</h4>
         <p>Nicht nur körperliche Kraft — sondern die innere Stärke, die durch herausfordernde Momente trägt.</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">⚖️</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-waage"/></svg>
         <h4>Balance</h4>
         <p>Gesundheit bedeutet Gleichgewicht: Leistung und Erholung, Disziplin und Genuss, Körper und Geist.</p>
       </div>
       <div class="karte">
-        <p class="symbol" aria-hidden="true">🧘</p>
+        <svg class="symbol" aria-hidden="true"><use href="#s-ruhe"/></svg>
         <h4>Bewusstsein</h4>
         <p>Wer seinen Körper versteht, kann ihn gezielt stärken. Bewusstsein ist der erste Schritt zu echter Veränderung.</p>
       </div>
