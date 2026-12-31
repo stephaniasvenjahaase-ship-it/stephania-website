@@ -1,0 +1,17 @@
+# Regeln für den Webserver (Apache). Wirken erst beim Hoster, nicht in der Vorschau.
+
+# Fehlerseite, der Status bleibt 404
+ErrorDocument 404 /404.html
+
+# Versteckte Dateien wie .git nie ausliefern. .well-known bleibt frei, zum Beispiel für Zertifikate.
+RedirectMatch 404 "/\.(?!well-known(/|$))"
+
+<IfModule mod_headers.c>
+  # Ergänzt die Regel im HTML. Es gilt immer die strengere von beiden, neue Quellen also an beiden Stellen eintragen.
+  Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  # Einen Tag nur HTTPS. Bewusst kurz und ohne Subdomains, dort kann anderes laufen.
+  Header always set Strict-Transport-Security "max-age=86400"
+</IfModule>
