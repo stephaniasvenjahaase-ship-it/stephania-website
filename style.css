@@ -82,6 +82,9 @@ section .innen>.stationen{margin-top:var(--s1)}
 .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:var(--s2)}
 .karte{padding:var(--s3);border-radius:var(--radius);background:var(--grund);border:1px solid var(--schmuck)}
 .karte>*+*{margin-top:var(--s1)}
+/* Preis und Knopf stehen in einer Reihe auf gleicher Höhe */
+.karte{display:flex;flex-direction:column}
+.karte>.preis{margin-top:auto;padding-top:var(--s1)}
 details>*+*{margin-top:var(--s2)}
 summary{min-height:44px;padding:10px 0;font-weight:700;color:var(--haupt);cursor:pointer}
 .paar{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
