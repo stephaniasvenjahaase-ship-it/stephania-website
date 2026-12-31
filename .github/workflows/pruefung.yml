@@ -1,0 +1,35 @@
+# Prüft die Website bei jeder Änderung, die nach main soll. Veröffentlicht nichts.
+name: Prüfung
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Keine Rechte und keine Geheimnisse: Das Repo ist öffentlich, Lesen geht ohne Anmeldung.
+permissions: {}
+
+concurrency:
+  group: pruefung-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  website:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Bewusst ohne fremde Actions, daher Git direkt
+      - name: Stand holen
+        run: |
+          git init -q .
+          git fetch -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout -q FETCH_HEAD
+
+      # Feste Versionen ohne weitere Abhängigkeiten, außerhalb der Website
+      - name: Werkzeuge holen
+        run: npm install --prefix "$RUNNER_TEMP/werkzeuge" --ignore-scripts --no-audit --no-fund --save-exact playwright-core@1.66.1 axe-core@4.14.1 vnu-jar@26.12.22
+
+      - name: Website prüfen
+        run: node .github/pruefung.cjs "$RUNNER_TEMP/werkzeuge"
