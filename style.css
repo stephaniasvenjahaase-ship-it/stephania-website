@@ -63,6 +63,13 @@ section .innen>h3.zwischen{margin-top:var(--s3)}
 .breit{max-width:65ch}
 .gross{font-size:1.25rem;line-height:1.45}
 
+.start>div>*+*{margin-top:var(--s2)}
+.start img{display:block;width:100%;max-width:360px;height:auto;border-radius:var(--radius)}
+@media (min-width:56em){
+  .start{display:grid;grid-template-columns:1fr 360px;align-items:center;gap:var(--s4)}
+  section .start>img{margin-top:0}
+}
+
 .knoepfe{display:flex;flex-wrap:wrap;gap:var(--s2)}
 .knopf{display:inline-block;padding:12px 24px;border:2px solid var(--haupt);border-radius:14px;background:var(--haupt);color:var(--grund);font-weight:700;text-decoration:none}
 .knopf.zwei{background:transparent;color:var(--haupt)}
