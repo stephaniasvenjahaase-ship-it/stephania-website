@@ -117,6 +117,8 @@ footer :focus-visible{outline-color:currentColor}
   .marken li{padding:2px 10px;font-size:.9375rem}
   .liste{line-height:1.45}
   .knopf{padding:9px 20px}
+  .start .knopf{flex:1 1 40%;text-align:center}
+  .start .knopf:first-child{flex-basis:100%}
 }
 /* Kontrastmodus: Logo behält hellen Grund, sonst ist es auf Schwarz kaum zu sehen */
 @media (forced-colors:active){.marke img{forced-color-adjust:none;border-radius:var(--s1);background:var(--grund)}}
