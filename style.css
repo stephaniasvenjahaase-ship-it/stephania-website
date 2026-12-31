@@ -70,6 +70,7 @@ section .innen>h3.zwischen{margin-top:var(--s3)}
   section .start>img{margin-top:0}
 }
 
+.adresse{-webkit-user-select:all;user-select:all}
 .knoepfe{display:flex;flex-wrap:wrap;gap:var(--s2)}
 .knopf{display:inline-block;padding:12px 24px;border:2px solid var(--haupt);border-radius:14px;background:var(--haupt);color:var(--grund);font-weight:700;text-decoration:none}
 .knopf.zwei{background:transparent;color:var(--haupt)}
