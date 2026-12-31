@@ -61,6 +61,7 @@ section .innen>h3.zwischen{margin-top:var(--s3)}
 .zeile{font-size:.875rem;font-weight:700;letter-spacing:.08em;color:var(--text-leise)}
 .zeile::after{content:"";display:block;width:48px;height:3px;margin-top:var(--s1);background:var(--schmuck)}
 .breit{max-width:65ch}
+.gross{font-size:1.25rem;line-height:1.45}
 
 .knoepfe{display:flex;flex-wrap:wrap;gap:var(--s2)}
 .knopf{display:inline-block;padding:12px 24px;border:2px solid var(--haupt);border-radius:14px;background:var(--haupt);color:var(--grund);font-weight:700;text-decoration:none}
