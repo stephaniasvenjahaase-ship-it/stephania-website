@@ -102,7 +102,7 @@ section .innen>.stationen{margin-top:var(--s1)}
 details>*+*{margin-top:var(--s2)}
 summary{min-height:44px;padding:10px 0;font-weight:700;color:var(--haupt);cursor:pointer}
 .paar{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
-svg[hidden]{display:none}
+.symbol-vorrat{display:none}
 .symbol{width:2rem;height:2rem;margin-left:-4px;fill:none;stroke:var(--haupt);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .liste{padding-left:1.25em;list-style:disc}
 .preis strong{font:700 2rem/1 var(--schrift-titel);font-variant-numeric:lining-nums;color:var(--haupt)}
