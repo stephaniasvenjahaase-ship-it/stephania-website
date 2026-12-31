@@ -98,6 +98,7 @@ footer :focus-visible{outline-color:currentColor}
 
 @media (max-width:40em){
   :root{--s3:16px;--s4:40px}
+  body{line-height:1.5}
   .marken li{padding:2px 10px;font-size:.9375rem}
   .liste{line-height:1.45}
   .knopf{padding:9px 20px}
